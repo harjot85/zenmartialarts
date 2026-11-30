@@ -5,14 +5,14 @@
     "plans": [
       {
         "name": "Drop-In",
-        "price": 20,
+        "price": 25,
         "unit": null,
         "blurb": "Any single class. No commitment.",
         "tag": null
       },
       {
         "name": "10-Class Punch Pass",
-        "price": 150,
+        "price": 200,
         "unit": null,
         "blurb": "Save $50 versus drop-in pricing. Use anytime, no expiry pressure.",
         "tag": null
@@ -25,21 +25,21 @@
     "plans": [
       {
         "name": "Grappling",
-        "price": 120,
+        "price": 150,
         "unit": "mo",
         "blurb": "BJJ and wrestling classes.",
         "tag": null
       },
       {
         "name": "Striking",
-        "price": 120,
+        "price": 150,
         "unit": "mo",
         "blurb": "Kickboxing, boxing, and Muay Thai classes.",
         "tag": null
       },
       {
         "name": "Unlimited",
-        "price": 140,
+        "price": 175,
         "unit": "mo",
         "blurb": "Every adult class on the schedule — grappling and striking both.",
         "tag": "Best Value"
@@ -51,14 +51,14 @@
     "plans": [
       {
         "name": "Twice a Week",
-        "price": 100,
+        "price": 150,
         "unit": "mo",
         "blurb": "Two classes a week, any kids' program.",
         "tag": null
       },
       {
         "name": "3+ Times a Week",
-        "price": 140,
+        "price": 175,
         "unit": "mo",
         "blurb": "Three or more classes a week for kids who can't get enough mat time.",
         "tag": null
